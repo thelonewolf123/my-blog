@@ -18,11 +18,20 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className="dark">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased dark:bg-gray-950`}
       >
-        {children}
+        <nav className="flex justify-center bg-gray-800">
+          <div className='w-[80rem] py-4'>
+            <h1 className="text-white text-2xl">
+              Cyberkrypts
+            </h1>
+          </div>
+        </nav>
+        <main className="mt-16 w-[80rem] mx-auto">
+          {children}
+        </main>
       </body>
     </html>
   );
